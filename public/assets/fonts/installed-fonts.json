@@ -1,0 +1,14 @@
+{
+    "poppins": {
+        "normal": "poppins_normal_719902cad6e9441fc4cfd0e5a986653b"
+    },
+    "bookman": {
+        "normal": "bookman_normal_71e99676be2550ef67c0625e8e271d10",
+        "bold": "\/home\/situgasc\/public_html\/simangga\/vendor\/dompdf\/dompdf\/lib\/fonts\/BOOKOSB",
+        "italic": "\/home\/situgasc\/public_html\/simangga\/vendor\/dompdf\/dompdf\/lib\/fonts\/BOOKOSI",
+        "bold_italic": "\/home\/situgasc\/public_html\/simangga\/vendor\/dompdf\/dompdf\/lib\/fonts\/BOOKOSBI"
+    },
+    "bookman old style": {
+        "normal": "bookman_old_style_normal_ef84040e03773b8f07641dacc69ba0bf"
+    }
+}

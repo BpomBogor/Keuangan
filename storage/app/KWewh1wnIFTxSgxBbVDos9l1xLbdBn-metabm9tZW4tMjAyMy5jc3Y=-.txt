@@ -1,0 +1,215 @@
+﻿Kepala Badan ;20
+Sekretaris Utama;16
+Deputi       Bidang       Pengawasan       Obat,       Narkotika, Psikotropika, Prekursor, dan Zat Adiktif;16
+Deputi     Bidang     Pengawasan     Obat           Tradisional, Suplemen Kesehatan, dan Kosmetik;16
+Deputi Bidang Pengawasan Pangan Olahan;16
+Deputi Bidang Penindakan;16
+Inspektur Utama;16
+Direktur       Standardisasi               Obat,               Narkotika, Psikotropika, Prekursor, dan Zat Adiktif;15
+Direktur Registrasi Obat;15
+Direktur     Pengawasan     Produksi     Obat,     Narkotika, Psikotropika, dan Prekursor;15
+Direktur      Pengawasan      Distribusi      dan      Pelayanan Obat, Narkotika, Psikotropika, dan Prekursor;15
+"Direktur   Pengawasan   Keamanan,   Mutu,   dan   Ekspor Impor  Obat,  Narkotika,  Psikotropika,  Prekursor,  dan
+Zat Adiktif";15
+"Direktur   Standardisasi   Obat   Tradisional,   Suplemen
+Kesehatan, dan Kosmetik";15
+Direktur     Registrasi     Obat     Tradisional,     Suplemen Kesehatan, dan Kosmetik;15
+Direktur        Pengawasan        Obat        Tradisional        dan Suplemen Kesehatan;15
+Direktur Pengawasan Kosmetik;15
+Direktur   Pemberdayaan      Masyarakat      dan      Pelaku Usaha   Obat   Tradisional,   Suplemen   Kesehatan,   dan Kosmetik;15
+Direktur Standardisasi Pangan Olahan;15
+Direktur Registrasi Pangan Olahan;15
+Direktur Pengawasan Produksi Pangan Olahan;15
+Direktur Pengawasan Peredaran Pangan Olahan;15
+Direktur   Pemberdayaan      Masyarakat      dan      Pelaku Usaha Pangan Olahan;15
+Direktur Cegah Tangkal;15
+Direktur Intelijen Obat dan Makanan;15
+Direktur Siber Obat dan Makanan;15
+Direktur Penyidikan Obat dan Makanan;15
+Inspektur I;15
+Inspektur II;15
+Kepala Biro Perencanaan dan Keuangan;15
+Kepala Biro Hukum dan Organisasi;15
+Kepala Biro Kerja Sama dan Hubungan Masyarakat;15
+Kepala Biro Sumber Daya Manusia;15
+Kepala Biro Umum;15
+Kepala Pusat Data dan Informasi Obat dan Makanan;15
+Kepala  Pusat  Pengembangan  Sumber  Daya  Manusia Pengawasan Obat dan Makanan;15
+Kepala    Pusat    Pengembangan    Pengujian    Obat    dan Makanan Nasional;15
+Kepala Pusat Analisis Kebijakan Obat dan Makanan;15
+Kepala Balai Besar Pengawas Obat dan Makanan;14
+Kepala Balai Pengawas Obat dan Makanan;13
+Kepala Balai Kalibrasi;13
+Kepala Balai Pengujian Produk Biologi;13
+Kepala Balai Pengujian Khusus Obat dan Makanan;13
+Kepala Bagian Tata Usaha;12
+Kepala Bagian Pengadaan Barang dan Jasa;12
+Kepala Bagian Pengelolaan Barang Milik Negara;12
+Kepala Bagian Rumah Tangga;12
+Kepala Bagian Protokol dan Kesekretariatan Pimpinan;12
+Kepala Loka Pengawas Obat dan Makanan;10
+Kepala Subbagian Protokol;10
+Kepala Subbagian Kesekretariatan Kepala Badan;10
+Kepala Subbagian Kesekretariatan Sekretaris Utama;10
+"Kepala  Subbagian     Kesekretariatan     Deputi     Bidang Pengawasan  Obat,  Narkotika,  Psikotropika,  Prekursor,
+dan Zat Adiktif";10
+"Kepala  Subbagian     Kesekretariatan     Deputi     Bidang
+Pengawasan   Obat   Tradisional,   Suplemen   Kesehatan, dan Kosmetik";10
+Kepala  Subbagian     Kesekretariatan     Deputi     Bidang Pengawasan Pangan Olahan;10
+Kepala  Subbagian     Kesekretariatan     Deputi     Bidang Penindakan;10
+Kepala  Subbagian  Tata  Usaha  Biro  Perencanaan  dan Keuangan;10
+Kepala     Subbagian     Tata     Usaha     Pusat     Data     dan Informasi Obat dan Makanan;10
+"Kepala   Subbagian   Tata   Usaha   Pusat   Pengembangan Sumber     Daya     Manusia     Pengawasan     Obat     dan
+Makanan";10
+Kepala   Subbagian   Tata   Usaha   Pusat   Pengembangan Pengujian Obat dan Makanan Nasional;10
+Kepala  Subbagian  Tata  Usaha  Pusat  Riset  dan  Kajian Obat dan Makanan;10
+Kepala Subbagian Tata Usaha Balai Kalibrasi;10
+"Kepala  Subbagian  Tata  Usaha  Balai  Pengujian  Produk
+Biologi";10
+"Kepala Subbagian Tata Usaha Balai Pengujian Khusus
+Obat dan Makanan";10
+Kepala   Subbagian   Tata   Usaha   Balai   Pengawas   Obat dan Makanan;9
+Analis Advokasi Hukum;7
+Analis Kelembagaan;7
+Analis Tata Laksana;7
+Analis Humas;7
+Analis Kerjasama Bilateral dan Regional;7
+Analis Protokol;7
+Analis Pengembangan SDM Aparatur;7
+Analis Obat dan Makanan;7
+Analis Barang Milik Negara;7
+Analis Sumber Daya Manusia Aparatur;7
+Penyusun Bahan Kebijakan;7
+Penelaah Kebijakan Pengadaan Barang dan Jasa;7
+Analis Penganggaran;7
+Analis Perencanaan;7
+Analis Sistem Informasi dan Jaringan;7
+Bendahara;7
+Analis Data dan Informasi;7
+Analis Layanan Umum;7
+Analis Keuangan;7
+Petugas Protokol;6
+Pranata Acara;6
+Pengelola Kepegawaian;6
+Pengelola Pengaduan Publik;6
+Pengelola Barang Milik Negara;6
+Pengelola Sistem dan Jaringan;6
+Pengelola Database;6
+Pengelola Keuangan;6
+Pranata Barang dan Jasa;6
+Sekretaris;6
+Teknisi Sarana dan Prasarana;5
+Pranata Jamuan;5
+Pemelihara Sarana dan Prasarana;5
+Pengadministrasi Keuangan;5
+Pengadministrasi Persuratan;5
+Pranata Pengambilan Sampel;5
+Pramu Laboratorium;5
+Petugas Keamanan;4
+Petugas Pengambil Contoh;3
+Pengemudi;3
+Analis Kebijakan Ahli Utama/Utama;14
+Analis Kebijakan Ahli Madya/Madya;12
+Analis Kebijakan Ahli Muda/Muda;10
+Analis Kebijakan Ahli Pertama/Pertama;8
+Analis Kepegawaian Ahli Madya/Madya;11
+Analis Kepegawaian Ahli Muda/Muda;9
+Analis Kepegawaian Ahli Pertama/Pertama;8
+Analis Kepegawaian Penyelia;8
+Analis Kepegawaian Mahir/Pelaksana Lanjutan;7
+Analis Kepegawaian Terampil/Pelaksana;6
+Analis SDM Aparatur Ahli Madya;12
+Analis SDM Aparatur Ahli Muda;10
+Analis SDM Aparatur Ahli Pertama;8
+Pranata SDM Aparatur Penyelia;8
+Pranata SDM Aparatur Mahir;7
+Pranata SDM Aparatur Terampil;6
+Arsiparis Ahli Utama/Utama;13
+Arsiparis Ahli Madya/Madya;11
+Arsiparis Ahli Muda/Muda;9
+Arsiparis Ahli Pertama/Pertama;8
+Arsiparis Penyelia;8
+Arsiparis Mahir/Pelaksana Lanjutan;7
+Arsiparis Terampil/Pelaksana;6
+Asesor SDM Aparatur Ahli Utama/Utama;14
+Asesor SDM Aparatur Ahli Madya/Madya;12
+Asesor SDM Aparatur Ahli Muda/Muda;10
+Asesor SDM Aparatur Ahli Pertama/Pertama;8
+Auditor Ahli Utama/Utama;14
+Auditor Ahli Madya/Madya;12
+Auditor Ahli Muda/Muda;10
+Auditor Ahli Pertama/Pertama;8
+Auditor Penyelia;9
+Auditor Mahir/Pelaksana Lanjutan;7
+Auditor Terampil/Pelaksana;6
+Auditor Kepegawaian Ahli Madya/Madya;11
+Auditor Kepegawaian Ahli Muda/Muda;9
+Auditor Kepegawaian Ahli Pertama/Pertama;8
+Psikolog Klinis Ahli Madya/Madya;11
+Psikolog Klinis Ahli Muda/Muda;9
+Psikolog Klinis Ahli Pertama/Pertama;8
+Pengawas Farmasi dan Makanan Ahli Utama/Utama;13
+Pengawas Farmasi dan Makanan Ahli Madya/Madya;12
+Pengawas Farmasi dan Makanan Ahli Muda/Muda;10
+Pengawas           Farmasi           dan           Makanan           Ahli Pertama/Pertama;8
+Pengawas Farmasi dan Makanan Penyelia;8
+Pengawas    Farmasi    dan    Makanan    Mahir/Pelaksana Lanjutan;7
+Pengawas Farmasi dan Makanan Terampil/Pelaksana;6
+Pengelola Pengadaan Barang/Jasa Ahli Madya/Madya;12
+Pengelola Pengadaan Barang/Jasa Ahli Muda/Muda;10
+Pengelola             Pengadaan             Barang/Jasa             Ahli Pertama/Pertama;8
+Perancang      Peraturan      Perundang-undangan      Ahli Utama/Utama;14
+Perancang      Peraturan      Perundang-undangan      Ahli Madya/Madya;12
+Perancang      Peraturan      Perundang-undangan      Ahli Muda/Muda;10
+Perancang      Peraturan      Perundang-undangan      Ahli Pertama/Pertama;8
+Perencana Ahli Utama/Utama;14
+Perencana Ahli Madya/Madya;12
+Perencana Ahli Muda/Muda;10
+Perencana Ahli Pertama/Pertama;8
+Pranata Hubungan Masyarakat Ahli Madya/Madya;11
+Pranata Hubungan Masyarakat Ahli Muda/Muda;9
+Pranata Hubungan Masyarakat Ahli Pertama/Pertama;8
+Pranata Hubungan Masyarakat Penyelia;8
+Pranata     Hubungan     Masyarakat     Mahir/Pelaksana Lanjutan;7
+Pranata Hubungan Masyarakat Terampil/Pelaksana;6
+Pranata Komputer Ahli Madya/Madya;11
+Pranata Komputer Ahli Muda/Muda;9
+Pranata Komputer Ahli Pertama/Pertama;8
+Pranata Komputer Penyelia;8
+Pranata Komputer Mahir/Pelaksana Lanjutan;7
+Pranata Komputer Terampil/Pelaksana;6
+Pustakawan Ahli Madya/Madya;11
+Pustakawan Ahli Muda/Muda;9
+Pustakawan Ahli Pertama/Pertama;8
+Pustakawan Penyelia;8
+Pustakawan Mahir/Pelaksana Lanjutan;7
+Pustakawan Terampil/Pelaksana;6
+Statistisi Ahli Madya/Madya;11
+Statistisi Ahli Muda/Muda;9
+Statistisi Ahli Pertama/Pertama;8
+Widyaiswara Ahli Utama/Utama;14
+Widyaiswara Ahli Madya/Madya;12
+Widyaiswara Ahli Muda/Muda;10
+Widyaiswara Ahli Pertama/Pertama;8
+Analis Anggaran Ahli Madya/Madya;12
+Analis Anggaran Ahli Muda/Muda;10
+Analis Anggaran Ahli Pertama/Pertama;8
+Penata Laksana Barang Penyelia;9
+Penata Laksana Barang Mahir;8
+Penata Laksana Barang Terampil;7
+Analis Pengelola Keuangan APBN Ahli Madya;12
+Analis Pengelola Keuangan APBN Ahli Muda;10
+Analis Pengelola Keuangan APBN Ahli Pertama;8
+Pranata Keuangan APBN Penyelia;9
+Pranata Keuangan APBN Mahir;8
+Pranata Keuangan APBN Terampil;7
+Analis Hukum Ahli Madya;11
+Analis Hukum Ahli Muda;9
+Analis Hukum Ahli Pertama;8
+Sandiman Ahli Madya/Madya;12
+Sandiman Ahli Muda/Muda;10
+Sandiman Ahli Pertama/Pertama;8
+Pengembang Teknologi Pembelajaran Ahli Utama;14
+Pengembang Teknologi Pembelajaran Ahli Madya;12
+Pengembang Teknologi Pembelajaran Ahli Muda;10
+Pengembang Teknologi Pembelajaran Ahli Pertama;8
